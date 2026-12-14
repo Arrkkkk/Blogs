@@ -6,7 +6,7 @@ Source files for my technical blog posts — the Markdown, images, and the scrip
 
 | Date | Post | Folder | Read it on |
 |------|------|--------|------------|
-| 2026-12 | **Model Collapse: What Happens When AI Learns From AI** — train a model on its own output and it slowly forgets the rare and the unusual. | [`model_collapse_post/`](model_collapse_post/) | [Medium](#) · [Dev.to](#) · [Substack](#) · [Hashnode](#) · [HN](#) |
+| 2026-12 | **Model Collapse: What Happens When AI Learns From AI** — train a model on its own output and it slowly forgets the rare and the unusual. | [`model_collapse_post/`](model_collapse_post/) | [Medium](https://rajitagrawal.medium.com/model-collapse-what-happens-when-ai-learns-from-ai-9de19160d528) · [Dev.to](https://dev.to/rajitagrawal/model-collapse-what-happens-when-ai-learns-from-ai-4p2e) |
 
 <!-- Add new posts at the top of the table. Replace (#) with live links. -->
 
