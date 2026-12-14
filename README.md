@@ -17,6 +17,7 @@ Blogs/
 ├── <topic>_post/
 │   ├── blog_<topic>.md      # the post (title / subtitle / tags header + body)
 │   ├── thumbnail.png        # cover image
+│   ├── PUBLISHED.md         # checklist of platforms + live links
 │   ├── images/              # figures referenced from the post
 │   └── scripts/             # code that generated the figures / experiments
 ├── _template/               # copy this to start a new post
@@ -28,7 +29,7 @@ Blogs/
 ## Workflow
 
 1. **New post:** `cp -r _template my_topic_post` and write.
-2. **Publish:** commit, push, post it on the platforms, then add the links to the table above.
+2. **Publish:** post it on the platforms, tick each one in the folder's `PUBLISHED.md` with its link, copy the links into the table above, then commit and push.
 3. **Offload locally:** once it's pushed, free the disk space:
    ```bash
    tools/offload.sh my_topic_post
